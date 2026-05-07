@@ -31,7 +31,8 @@ The dashboard provides business insights through dynamic visualizations and KPI 
 
 ## Dashboard Preview
 
-(Add your dashboard screenshot here)
+<img width="958" height="594" alt="image" src="https://github.com/user-attachments/assets/c210d2e0-6cdd-4d21-891a-384e9f8cd9ab" />
+
 
 ---
 
